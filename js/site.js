@@ -67,25 +67,38 @@ window.SITE = {
     S.whatsapp && `<li><a href="https://wa.me/${esc(S.whatsapp)}">WhatsApp</a></li>`,
     S.address && `<li>${esc(S.address)}</li>`,
   ].filter(Boolean).join('');
-  const socials = Object.entries(S.socials).filter(([, u]) => u)
-    .map(([k, u]) => `<li><a href="${esc(u)}" rel="noopener">${k[0].toUpperCase() + k.slice(1)}</a></li>`).join('');
 
+  const SVC = [['services.html#erp', 'Custom ERP systems'], ['services.html#web', 'Web applications'], ['services.html#mobile', 'Mobile apps'],
+    ['services.html#pos', 'POS & retail'], ['services.html#design', 'UI/UX & websites'], ['services.html#support', 'Support & growth']];
+  const socialLinks = Object.entries(S.socials).filter(([, u]) => u)
+    .map(([k, u]) => `<a href="${esc(u)}" rel="noopener">${({ linkedin: 'LinkedIn', github: 'GitHub', facebook: 'Facebook', instagram: 'Instagram' })[k] || esc(k)}</a>`).join('');
   const foot = document.getElementById('site-foot');
   if (foot) {
     foot.className = 'site-foot';
-    foot.innerHTML = `<div class="wrap">
+    const page = (document.body.dataset.section || '');
+    foot.innerHTML = `
+    <div class="foot-top"${page === 'contact.html' ? ' hidden' : ''}>
+      <div class="wrap">
+        <div><h2>${esc(foot.dataset.title || 'Ready to build something that runs your business?')}</h2><p>${esc(foot.dataset.text || 'Tell us how you work today. We reply within one working day with a plan and a clear price.')}</p></div>
+        <div class="btns"><a class="btn white" href="${esc(foot.dataset.href || 'contact.html')}">${esc(foot.dataset.btn || 'Start a project')} <span class="arr">→</span></a>${foot.dataset.href ? '' : '<a class="btn" href="hmd-container-app.html">See our ERP</a>'}</div>
+      </div>
+    </div>
+    <div class="foot-main"><div class="wrap">
       <div class="foot-grid">
         <div>
           <a class="brand" href="index.html">${LOGO}<b>${esc(S.short)}</b><span>Technologies</span></a>
-          <p style="color:var(--mute);margin-top:16px;max-width:36ch">${esc(S.tagline)} ERP, web and mobile software for businesses that trade, stock and sell.</p>
-          <a class="btn primary" href="contact.html" style="margin-top:6px">Start a project <span class="arr">→</span></a>
+          <p class="foot-about">${esc(S.tagline)} ERP, web and mobile software for businesses that trade, stock and sell.</p>
+          <div class="socials">${socialLinks}</div>
         </div>
         <div><h4>Company</h4><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
+        <div><h4>Services</h4><ul>${SVC.map(([h, l]) => `<li><a href="${h}">${esc(l)}</a></li>`).join('')}</ul></div>
         <div><h4>Products</h4><ul>${(window.PROJECTS || []).filter(p => p.status !== 'soon').slice(0, 5).map(p => `<li><a href="${esc(p.link || 'work.html')}">${esc(p.title)}</a></li>`).join('')}<li><a href="work.html">All work</a></li></ul></div>
-        <div><h4>Contact</h4><ul>${contactLines}${socials}</ul></div>
+        <div><h4>Contact</h4><ul>${contactLines}${S.hours ? `<li>${esc(S.hours)}</li>` : ''}<li><a href="contact.html">Send a message →</a></li></ul></div>
       </div>
-      <div class="foot-base"><span>© ${new Date().getFullYear()} ${esc(S.name)}. All rights reserved.</span><span>Made in Pakistan</span></div>
-    </div>`;
+      <div class="foot-base"><span>© ${new Date().getFullYear()} ${esc(S.name)}. All rights reserved.</span><span><span class="dot"></span>Made in Pakistan · <a href="#top" id="to-top">Back to top ↑</a></span></div>
+    </div></div>`;
+    const tt = foot.querySelector('#to-top');
+    if (tt) tt.addEventListener('click', e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
   }
 
   // Reveal-on-scroll (one purposeful motion)
