@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HMD Technologies</title>
+<meta name="description" content="HMD Technologies builds ERP, web and mobile software for businesses that import, stock and sell. Makers of the HMD Container App.">
+<meta property="og:title" content="HMD Technologies — business software that runs real operations">
+<meta property="og:description" content="ERP, web and mobile software. Makers of the HMD Container App.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-section="index.html">
+<header id="site-head" class="site-head"></header>
+
+<main>
+<style>
+.hero{padding:clamp(48px,7vw,96px) max(5vw,18px) 0;background:var(--bg)}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 56px;align-items:end}
+.hero h1{font-size:clamp(40px,6.2vw,72px);max-width:13ch}
+.hero .lead{margin-bottom:24px}
+.yard{position:relative;margin-top:clamp(32px,4vw,56px);background:linear-gradient(var(--bg) 0,var(--plane2) 100%);border-bottom:1px solid var(--line)}
+.yard svg{width:100%;height:auto;min-height:250px}
+.yard-note{position:absolute;right:max(5vw,18px);bottom:18px;font-size:14px;color:var(--mute);background:var(--bg);padding:6px 12px;border-radius:99px;border:1px solid var(--line)}
+@media(max-width:820px){.hero-top{grid-template-columns:minmax(0,1fr)}.yard-note{display:none}}
+@keyframes lower{0%,15%{transform:translateY(-26px)}60%,100%{transform:translateY(0)}}
+.hang{animation:lower 3.2s cubic-bezier(.4,0,.2,1) .4s both}
+.cable{animation:cab 3.2s cubic-bezier(.4,0,.2,1) .4s both;transform-origin:top}
+@keyframes cab{0%,15%{transform:scaleY(.62)}60%,100%{transform:scaleY(1)}}
+</style>
+<section class="hero">
+  <div class="wrap hero-top">
+    <div>
+      <div class="label">Software house · Pakistan</div>
+      <h1>We build the software your business runs on.</h1>
+    </div>
+    <div>
+      <p class="lead">ERP systems, web apps and mobile apps for companies that buy, stock and sell. Planned with you, built properly, and supported after launch.</p>
+      <div class="btns">
+        <a class="btn primary" href="contact.html">Start a project <span class="arr">→</span></a>
+        <a class="btn" href="hmd-container-app.html">See the HMD Container App</a>
+      </div>
+    </div>
+  </div>
+  <div class="yard">
+    <svg viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A gantry crane lowering the yellow HMD container onto a stack of containers">
+      <defs>
+        <g id="ct">
+          <polygon points="0,0 150,0 186,-22 36,-22" fill="var(--c)"/>
+          <polygon points="0,0 150,0 186,-22 36,-22" fill="#fff" opacity=".28"/>
+          <rect width="150" height="60" fill="var(--c)"/>
+          <path d="M9 5v50M18 5v50M27 5v50M36 5v50M45 5v50M54 5v50M63 5v50M72 5v50M81 5v50M90 5v50M99 5v50M108 5v50M117 5v50M126 5v50M135 5v50M144 5v50" stroke="#000" stroke-opacity=".16" stroke-width="2"/>
+          <polygon points="150,0 186,-22 186,38 150,60" fill="var(--c)"/>
+          <polygon points="150,0 186,-22 186,38 150,60" fill="#000" opacity=".3"/>
+          <path d="M162 -7v52M174 -15v52" stroke="#000" stroke-opacity=".35" stroke-width="1.5"/>
+          <path d="M0 0h150l36-22M150 0v60M0 0v60h150l36-22v-60H36L0 0" fill="none" stroke="#111110" stroke-width="1.2" stroke-linejoin="round"/>
+        </g>
+      </defs>
+      <rect x="0" y="400" width="1200" height="40" fill="var(--plane)"/>
+      <ellipse cx="740" cy="404" rx="470" ry="10" fill="#000" opacity=".12"/>
+
+      <!-- left stack -->
+      <use href="#ct" x="60" y="340" style="--c:#c9c9c4"/>
+      <use href="#ct" x="60" y="280" style="--c:#f4f4f1"/>
+      <use href="#ct" x="210" y="340" style="--c:#2a2a28"/>
+
+      <!-- main stack -->
+      <use href="#ct" x="430" y="340" style="--c:#8f8f8a"/>
+      <use href="#ct" x="580" y="340" style="--c:#f4f4f1"/>
+      <use href="#ct" x="730" y="340" style="--c:#2a2a28"/>
+      <use href="#ct" x="880" y="340" style="--c:#c9c9c4"/>
+      <use href="#ct" x="430" y="280" style="--c:#2a2a28"/>
+      <use href="#ct" x="730" y="280" style="--c:#c9c9c4"/>
+      <use href="#ct" x="880" y="280" style="--c:#f4f4f1"/>
+      <use href="#ct" x="880" y="220" style="--c:#8f8f8a"/>
+      <!-- empty slot -->
+      <path d="M580 280h150v60H580zM580 280l36-22h150l-36 22M766 258v60l-36 22" fill="none" stroke="var(--mute)" stroke-width="1.6" stroke-dasharray="6 6"/>
+
+      <!-- gantry crane -->
+      <g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round">
+        <rect x="370" y="26" width="800" height="26" fill="var(--bg)"/>
+        <path d="M370 52l26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26 26-26 26 26" stroke-width="1.6"/>
+        <path d="M392 52v348M412 52v348M392 100l20 40-20 40 20 40-20 40 20 40-20 40 20 20" stroke-width="2.4"/>
+        <path d="M1128 52v348M1148 52v348M1128 100l20 40-20 40 20 40-20 40 20 40-20 40 20 20" stroke-width="2.4"/>
+        <path d="M380 400h44M1116 400h44" stroke-width="6"/>
+      </g>
+      <rect x="650" y="52" width="70" height="16" fill="var(--ink)"/>
+      <g class="cable"><path d="M665 68 610 122M705 68 760 122" stroke="var(--ink)" stroke-width="2"/></g>
+      <g class="hang">
+        <rect x="596" y="118" width="170" height="7" fill="var(--ink)"/>
+        <use href="#ct" x="580" y="150" style="--c:#ffe600"/>
+        <rect x="596" y="166" width="66" height="26" rx="2" fill="#111110"/>
+        <text x="629" y="185" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-weight="700" font-size="16" fill="#ffe600">HMD</text>
+      </g>
+    </svg>
+    <span class="yard-note">Every project we ship gets its own container.</span>
+  </div>
+</section>
+
+<style>.flag .sec-head{margin-bottom:32px}</style>
+<section class="band flag">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="label">Flagship product</div><h2>HMD Container App</h2></div>
+      <p>Built for importers who buy by the container. Track every container from purchase order to last sale, with landed cost and true margin per container.</p>
+    </div>
+    <div class="boxes" id="flag-card"></div>
+  </div>
+</section>
+
+<section class="band concrete">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="label">What we do</div><h2>Software for the way your business actually works</h2></div>
+      <p>We start from your process, your documents and your reports, then build the system around them. No forcing your team into a generic template.</p>
+    </div>
+    <div class="grid g3" id="svc"></div>
+    <div class="btns" style="margin-top:32px"><a class="btn" href="services.html">All services <span class="arr">→</span></a></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="label">How we work</div><h2>From first call to a system your team uses daily</h2></div>
+      <p>Small, visible steps. You see working screens early and often, so there are no surprises at launch.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h3>Understand</h3><p>We sit with your team, map the process, documents and reports you depend on.</p></div>
+      <div class="step rv"><h3>Design</h3><p>Clickable screens and a clear scope you approve before development starts.</p></div>
+      <div class="step rv"><h3>Build</h3><p>Module by module, with a demo after each step and your feedback built in.</p></div>
+      <div class="step rv"><h3>Launch &amp; support</h3><p>Data migration, training and ongoing support as your business grows.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band concrete">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="label">Our work</div><h2>Projects in the yard</h2></div>
+      <p>Each product we ship gets its own container. More are being loaded right now.</p>
+    </div>
+    <div class="boxes" id="work"></div>
+    <div class="btns" style="margin-top:32px"><a class="btn" href="work.html">View all work <span class="arr">→</span></a></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="label">Who we help</div><h2>Built for businesses that move goods</h2></div>
+      <p>Our software is shaped around trade, stock and money: the places where spreadsheets stop working.</p>
+    </div>
+    <div class="grid g4">
+      <div class="tile rv"><h3>Importers &amp; traders</h3><p>Container-wise costing, supplier currencies, landed cost and margin.</p></div>
+      <div class="tile rv"><h3>Distribution &amp; wholesale</h3><p>Stock across branches, sales and returns, customer ledgers.</p></div>
+      <div class="tile rv"><h3>Retail &amp; POS</h3><p>Fast billing, inventory sync and daily sales reporting.</p></div>
+      <div class="tile rv"><h3>Service companies</h3><p>Custom portals, workflows and dashboards for your team.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band yellow">
+  <div class="wrap sec-head" style="margin:0">
+    <div><h2>Have a process that's outgrown spreadsheets?</h2></div>
+    <div><p style="margin-bottom:20px">Tell us how your business runs today. We'll come back with a plan, a timeline and a clear price.</p>
+      <div class="btns"><a class="btn dark" href="contact.html">Talk to us <span class="arr">→</span></a></div></div>
+  </div>
+</section>
+</main>
+
+<footer id="site-foot" class="site-foot"></footer>
+
+<script src="js/projects.js"></script>
+<script src="js/services.js"></script>
+<script src="js/site.js"></script>
+<script>
+{
+  const P = window.PROJECTS;
+  document.getElementById('flag-card').innerHTML = P.filter(p => p.featured).map(projectCard).join('');
+  document.getElementById('work').innerHTML = P.filter(p => !p.featured).slice(0, 3).map(projectCard).join('');
+  document.getElementById('svc').innerHTML = window.SERVICES.slice(0, 6).map(s =>
+    `<div class="tile rv"><div class="ico">${s.icon}</div><h3>${esc(s.title)}</h3><p>${esc(s.short)}</p></div>`).join('');
+  document.querySelectorAll('#svc .rv').forEach(el => el.classList.add('in'));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact · HMD Technologies</title>
+<meta name="description" content="Start a project or book a demo of the HMD Container App.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-section="contact.html">
+<header id="site-head" class="site-head"></header>
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
+    <h1>Start a project</h1>
+    <p class="lead">Tell us a little about your business and what you need. We reply within one working day.</p>
+  </div>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.form .full{grid-column:1/-1}
+.side{background:var(--plane2);border-radius:var(--r);padding:28px;display:grid;gap:18px}
+.side h3{margin-bottom:4px}
+.side .row small{display:block}
+.side .row a,.side .row span{font-weight:600;font-size:17px;text-decoration:none;overflow-wrap:anywhere}
+.done{border:2px solid var(--ink);background:var(--acc);color:#111110;border-radius:var(--r);padding:24px}
+.done h3{margin-bottom:6px}
+.done p{margin:0}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+  <div class="wrap ct">
+    <div>
+      <form class="form" id="form" novalidate>
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-phone">Phone / WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field full"><label for="f-need">What do you need?</label>
+          <select id="f-need" name="need">
+            <option value="hmd-container-app">Demo of the HMD Container App</option>
+            <option value="erp">Custom ERP system</option>
+            <option value="web">Web application</option>
+            <option value="mobile">Mobile app</option>
+            <option value="website">Company website</option>
+            <option value="other">Something else</option>
+          </select></div>
+        <div class="field full"><label for="f-msg">Tell us about it</label><textarea id="f-msg" name="message" required placeholder="What does your business do, and what should the software help with?"></textarea></div>
+        <div class="full"><button class="btn primary" type="submit">Send message <span class="arr">→</span></button>
+          <p class="small" id="f-err" role="alert" style="margin-top:12px"></p></div>
+      </form>
+      <div class="done" id="done" hidden><h3>Thank you!</h3><p id="done-msg">Your message is ready. We'll get back to you within one working day.</p></div>
+    </div>
+    <aside class="side" id="side"></aside>
+  </div>
+</section>
+
+<section class="band concrete">
+  <div class="wrap" style="max-width:860px">
+    <div class="label">Questions</div>
+    <h2 style="margin-bottom:28px">Common questions</h2>
+    <details class="qa"><summary>How much does a project cost?</summary><p>It depends on scope. After a short call we send a written proposal with a fixed price or a clear monthly plan, so there are no surprises.</p></details>
+    <details class="qa"><summary>How long does it take?</summary><p>A company website takes a few weeks. A custom ERP is delivered module by module over a few months, and you start using the first modules early.</p></details>
+    <details class="qa"><summary>Can the HMD Container App be customised for my business?</summary><p>Yes. Branches, currencies, statuses, documents and reports are all configurable, and we can add modules you need.</p></details>
+    <details class="qa"><summary>Can you move our data from Excel or an old system?</summary><p>Yes. Data migration and staff training are part of every launch.</p></details>
+    <details class="qa"><summary>Do you work with clients outside Pakistan?</summary><p>Yes. We work remotely with clients in other countries and support multiple currencies out of the box.</p></details>
+  </div>
+</section>
+</main>
+<footer id="site-foot" class="site-foot"></footer>
+<script src="js/projects.js"></script>
+<script src="js/site.js"></script>
+<script>
+{
+  const S = SITE;
+  const rows = [
+    S.email && ['Email', `<a href="mailto:${esc(S.email)}">${esc(S.email)}</a>`],
+    S.phone && ['Phone', `<a href="tel:${esc(S.phone.replace(/\s/g, ''))}">${esc(S.phone)}</a>`],
+    S.whatsapp && ['WhatsApp', `<a href="https://wa.me/${esc(S.whatsapp)}" rel="noopener">Chat on WhatsApp</a>`],
+    S.address && ['Location', `<span>${esc(S.address)}</span>`],
+    S.hours && ['Hours', `<span>${esc(S.hours)}</span>`],
+  ].filter(Boolean);
+  document.getElementById('side').innerHTML = `<div><h3>Talk to us directly</h3><p class="small" style="margin:0">Prefer a call? Reach us any time in working hours.</p></div>` +
+    rows.map(([k, v]) => `<div class="row"><small>${k}</small>${v}</div>`).join('');
+
+  const form = document.getElementById('form'), err = document.getElementById('f-err');
+  try {
+    const want = new URLSearchParams(location.search).get('project');
+    if (want && form.need.querySelector(`option[value="${CSS.escape(want)}"]`)) form.need.value = want;
+  } catch (e) {}
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    err.textContent = '';
+    const d = Object.fromEntries(new FormData(form));
+    if (!d.name.trim() || !d.message.trim()) { err.textContent = 'Please add your name and a short message.'; return; }
+    if (!/^\S+@\S+\.\S+$/.test(d.email)) { err.textContent = 'Please enter a valid email address.'; form.email.focus(); return; }
+    const need = form.need.options[form.need.selectedIndex].text;
+    const body = `Name: ${d.name}\nCompany: ${d.company}\nEmail: ${d.email}\nPhone: ${d.phone}\nNeed: ${need}\n\n${d.message}`;
+    const finish = msg => { form.hidden = true; const done = document.getElementById('done'); done.hidden = false; document.getElementById('done-msg').textContent = msg; };
+
+    if (S.formEndpoint) {
+      try {
+        const r = await fetch(S.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...d, need }) });
+        if (!r.ok) throw new Error();
+        finish('Your message has been sent. We\'ll get back to you within one working day.');
+      } catch (x) { err.textContent = 'Sorry, the message could not be sent. Please try again or contact us directly.'; }
+      return;
+    }
+    if (S.email) {
+      location.href = `mailto:${S.email}?subject=${encodeURIComponent('Website enquiry: ' + need)}&body=${encodeURIComponent(body)}`;
+      finish(`Your email app should open with the message ready to send. If it didn't, write to ${S.email}.`);
+      return;
+    }
+    if (S.whatsapp) {
+      location.href = `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(body)}`;
+      finish('WhatsApp should open with your message ready to send.');
+      return;
+    }
+    err.textContent = 'Contact details are not set up yet. Please try again later.';
+  });
+}
+</script>
+</body>
+</html>
