@@ -6,7 +6,7 @@ COLOUR  White ground, cobalt #0047AB as the one brand colour (same as the HMD ER
 TYPE    Hanken Grotesk throughout, four sizes. LAYOUT: wide margins, bands full width, content 1240px.
 */
 :root{
-  color-scheme:light dark;
+  color-scheme:light; /* always white, even when the visitor's computer is in dark mode */
   --bg:light-dark(#ffffff,#0b1220);
   --ink:light-dark(#0b1530,#eef3fc);
   --mute:light-dark(#4d5a75,#a3b3cf);
@@ -24,7 +24,6 @@ TYPE    Hanken Grotesk throughout, four sizes. LAYOUT: wide margins, bands full 
   --f:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 :root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 *{box-sizing:border-box;min-width:0}
