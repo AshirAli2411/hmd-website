@@ -76,8 +76,8 @@ window.SITE = {
     foot.innerHTML = `<div class="wrap">
       <div class="foot-grid">
         <div>
-          <a class="brand" href="index.html" style="color:#f2f2ee">${LOGO}<b>${esc(S.short)}</b><span>Technologies</span></a>
-          <p style="color:#a9a9a3;margin-top:16px;max-width:36ch">${esc(S.tagline)} ERP, web and mobile software for businesses that trade, stock and sell.</p>
+          <a class="brand" href="index.html">${LOGO}<b>${esc(S.short)}</b><span>Technologies</span></a>
+          <p style="color:var(--mute);margin-top:16px;max-width:36ch">${esc(S.tagline)} ERP, web and mobile software for businesses that trade, stock and sell.</p>
           <a class="btn primary" href="contact.html" style="margin-top:6px">Start a project <span class="arr">→</span></a>
         </div>
         <div><h4>Company</h4><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
