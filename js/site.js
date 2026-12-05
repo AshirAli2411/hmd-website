@@ -28,7 +28,7 @@ window.SITE = {
   window.esc = esc;
   document.documentElement.classList.remove('no-js');
 
-  const LOGO = `<svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="9" width="32" height="16" rx="1.5" fill="#ffe600" stroke="currentColor" stroke-width="2"/><path d="M7 12v10M11 12v10M15 12v10M19 12v10M23 12v10M27 12v10" stroke="currentColor" stroke-width="1.6"/><rect x="1" y="5" width="32" height="4" fill="currentColor"/></svg>`;
+  const LOGO = `<svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="9" width="32" height="16" rx="2" fill="#0047ab"/><path d="M7 12v10M11 12v10M15 12v10M19 12v10M23 12v10M27 12v10" stroke="#fff" stroke-opacity=".75" stroke-width="1.6"/><rect x="1" y="5" width="32" height="4" fill="currentColor"/></svg>`;
   window.LOGO = LOGO;
 
   const NAV = [

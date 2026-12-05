@@ -63,19 +63,19 @@
       <ellipse cx="740" cy="404" rx="470" ry="10" fill="#000" opacity=".12"/>
 
       <!-- left stack -->
-      <use href="#ct" x="60" y="340" style="--c:#c9c9c4"/>
-      <use href="#ct" x="60" y="280" style="--c:#f4f4f1"/>
-      <use href="#ct" x="210" y="340" style="--c:#2a2a28"/>
+      <use href="#ct" x="60" y="340" style="--c:#c9d6ec"/>
+      <use href="#ct" x="60" y="280" style="--c:#f4f7fc"/>
+      <use href="#ct" x="210" y="340" style="--c:#1d2f55"/>
 
       <!-- main stack -->
-      <use href="#ct" x="430" y="340" style="--c:#8f8f8a"/>
-      <use href="#ct" x="580" y="340" style="--c:#f4f4f1"/>
-      <use href="#ct" x="730" y="340" style="--c:#2a2a28"/>
-      <use href="#ct" x="880" y="340" style="--c:#c9c9c4"/>
-      <use href="#ct" x="430" y="280" style="--c:#2a2a28"/>
-      <use href="#ct" x="730" y="280" style="--c:#c9c9c4"/>
-      <use href="#ct" x="880" y="280" style="--c:#f4f4f1"/>
-      <use href="#ct" x="880" y="220" style="--c:#8f8f8a"/>
+      <use href="#ct" x="430" y="340" style="--c:#8ea3c7"/>
+      <use href="#ct" x="580" y="340" style="--c:#f4f7fc"/>
+      <use href="#ct" x="730" y="340" style="--c:#1d2f55"/>
+      <use href="#ct" x="880" y="340" style="--c:#c9d6ec"/>
+      <use href="#ct" x="430" y="280" style="--c:#1d2f55"/>
+      <use href="#ct" x="730" y="280" style="--c:#c9d6ec"/>
+      <use href="#ct" x="880" y="280" style="--c:#f4f7fc"/>
+      <use href="#ct" x="880" y="220" style="--c:#8ea3c7"/>
       <!-- empty slot -->
       <path d="M580 280h150v60H580zM580 280l36-22h150l-36 22M766 258v60l-36 22" fill="none" stroke="var(--mute)" stroke-width="1.6" stroke-dasharray="6 6"/>
 
@@ -91,23 +91,34 @@
       <g class="cable"><path d="M665 68 610 122M705 68 760 122" stroke="var(--ink)" stroke-width="2"/></g>
       <g class="hang">
         <rect x="596" y="118" width="170" height="7" fill="var(--ink)"/>
-        <use href="#ct" x="580" y="150" style="--c:#ffe600"/>
-        <rect x="596" y="166" width="66" height="26" rx="2" fill="#111110"/>
-        <text x="629" y="185" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-weight="700" font-size="16" fill="#ffe600">HMD</text>
+        <use href="#ct" x="580" y="150" style="--c:#0047ab"/>
+        <rect x="596" y="166" width="66" height="26" rx="2" fill="#ffffff"/>
+        <text x="629" y="185" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-weight="700" font-size="16" fill="#0047ab">HMD</text>
       </g>
     </svg>
     <span class="yard-note">Every project we ship gets its own container.</span>
   </div>
 </section>
 
-<style>.flag .sec-head{margin-bottom:32px}</style>
+<style>.flag .sec-head{margin-bottom:32px}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.mini-i{display:block;text-decoration:none;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .2s,box-shadow .2s}
+.mini-i:hover{transform:translateY(-3px);box-shadow:0 16px 36px -18px rgba(6,26,64,.45)}
+.mini-i img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:left top}
+.mini-i span{display:block;padding:14px 16px;font-weight:600}
+@media(max-width:760px){.mini{grid-template-columns:minmax(0,1fr)}}</style>
 <section class="band flag">
   <div class="wrap">
     <div class="sec-head">
       <div><div class="label">Flagship product</div><h2>HMD Container App</h2></div>
-      <p>Built for importers who buy by the container. Track every container from purchase order to last sale, with landed cost and true margin per container.</p>
+      <p>Cloud ERP for importers who buy by the container. Track every container from purchase order to last sale, with landed cost and true profit, across branches and currencies.</p>
     </div>
     <div class="boxes" id="flag-card"></div>
+    <div class="mini rv">
+      <a class="mini-i" href="hmd-container-app.html#tour"><img src="assets/screens/loads.webp" alt="Loads list" loading="lazy" width="1920" height="1200"><span>Every container in one list</span></a>
+      <a class="mini-i" href="hmd-container-app.html#tour"><img src="assets/screens/load.webp" alt="Load detail with profit" loading="lazy" width="1920" height="1200"><span>True profit per container</span></a>
+      <a class="mini-i" href="hmd-container-app.html#tour"><img src="assets/screens/profit.webp" alt="Profitability report" loading="lazy" width="1920" height="1200"><span>19 reports, export to Excel &amp; PDF</span></a>
+    </div>
   </div>
 </section>
 
@@ -163,7 +174,7 @@
   </div>
 </section>
 
-<section class="band yellow">
+<section class="band blue">
   <div class="wrap sec-head" style="margin:0">
     <div><h2>Have a process that's outgrown spreadsheets?</h2></div>
     <div><p style="margin-bottom:20px">Tell us how your business runs today. We'll come back with a plan, a timeline and a clear price.</p>

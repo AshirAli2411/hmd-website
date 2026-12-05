@@ -21,7 +21,8 @@ Static, multi-page website for HMD Technologies. No build step, no framework: pl
 | Email, phone, WhatsApp, address, socials, live-demo link, form endpoint | `js/site.js` (the `SITE` object at the top) |
 | Portfolio projects / cards | `js/projects.js` (the `PROJECTS` array) |
 | Services list | `js/services.js` |
-| Colours, fonts, spacing | `css/style.css` (variables at the top) |
+| Colours (white + cobalt #0047AB), fonts, spacing | `css/style.css` (variables at the top) |
+| App screenshots | `assets/screens/*.webp` (taken from the ERP demo, Cobalt look) |
 
 ### Add a new project card
 
