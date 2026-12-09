@@ -1,248 +1,201 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en-GB" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light">
 <title>HMD Container App · HMD Technologies</title>
-<meta name="description" content="HMD Container App: cloud ERP for importers and wholesalers. Every container from purchase to last sale, with landed cost, profit, branches, shipments and 19 reports.">
-<meta property="og:image" content="assets/screens/dashboard.webp">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap">
-<link rel="stylesheet" href="css/style.css?v=4">
+<meta name="claude:search" content="HMD Technologies website: a UK technology company building custom ERP systems, business software, workflow automation, inventory, logistics and finance systems. White and cobalt motion-led design with cobalt data lines, a hero where the Container App, case studies and solutions converge into one business system, an interactive ERP demo, industry selector and concept case studies.">
+<meta name="description" content="The HMD Container App is a cloud ERP for importers and wholesalers. Follow every container from purchase order to last sale, with landed cost, branch stock, 19 reports and true profit per load.">
+<link rel="canonical" href="https://hmdtrade.co.uk/hmd-container-app.html">
+
+<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="light">
+<meta property="og:site_name" content="HMD Technologies">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="HMD Container App · HMD Technologies">
+<meta property="og:description" content="The HMD Container App is a cloud ERP for importers and wholesalers. Follow every container from purchase order to last sale, with landed cost, branch stock, 19 reports and true profit per load.">
+<meta property="og:url" content="https://hmdtrade.co.uk/hmd-container-app.html">
+<meta property="og:image" content="https://hmdtrade.co.uk/assets/img/og-container-app.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body data-section="work.html">
-<header id="site-head" class="site-head"></header>
-<main>
-<style>
-.cs-hero{padding:clamp(48px,7vw,96px) max(5vw,18px) 0;background:var(--bg)}
-.cs-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 56px;align-items:end}
-.cs-hero h1{font-size:clamp(40px,6vw,68px)}
-.shot{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 30px 70px -30px rgba(6,26,64,.55);position:relative}
-.shot img{display:block;width:100%;height:auto;aspect-ratio:16/10}
-.shot::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(6,26,64,.10)}
-.hero-shot{margin-top:clamp(32px,4vw,56px);position:relative}
-.hero-plate{position:absolute;z-index:2;top:-14px;left:24px;background:var(--acc);color:#fff;font-weight:700;font-size:13px;letter-spacing:.04em;padding:5px 12px;border-radius:4px}
-.hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:18px 2px 8px;color:var(--mute);font-size:14px}
-.hero-foot b{color:var(--acc-text)}
-@media(max-width:820px){.cs-top{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="cs-hero">
-  <div class="wrap">
-    <div class="crumbs"><a href="index.html">Home</a> / <a href="work.html">Work</a> / HMD Container App</div>
-    <div class="cs-top">
-      <div><div class="label">Flagship product · Cloud ERP</div><h1>HMD Container App</h1></div>
-      <div>
-        <p class="lead">Know exactly what every container cost you, what it earned and what is still left in it. From purchase order to the last sale, across branches and currencies.</p>
-        <div class="btns" id="cs-btns"><a class="btn primary" href="contact.html?project=hmd-container-app">Request a demo <span class="arr">→</span></a><a class="btn" href="#tour">Take the tour</a></div>
-      </div>
-    </div>
-    <div class="hero-shot">
-      <span class="hero-plate">HMDU 000001</span>
-      <button class="shot" type="button" data-zoom="0" aria-label="Enlarge: Dashboard"><img src="assets/screens/dashboard.webp" alt="HMD Container App dashboard: sales, stock value, active loads and branch figures" width="1920" height="1200"></button>
-    </div>
-    <div class="hero-foot"><span>Real screens from the app, shown with demo data.</span><span><b>Live in production</b> · multi-branch, multi-currency</span></div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="label">The problem</div><h2>Importers buy by the container, but most software counts by the item</h2></div>
-      <div>
-        <p>Goods arrive in containers from different suppliers, priced in different currencies. Freight, duty and clearing charges come later. Stock sold today may come from three different containers and two branches.</p>
-        <p style="margin:0">In spreadsheets, the real profit of a container is only known weeks after it's sold out, if at all. The HMD Container App makes the container the centre of everything.</p>
-      </div>
-    </div>
-    <div class="grid g4" id="facts"></div>
-  </div>
-</section>
-
-<style>
-.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.st{position:relative;background:var(--card);border:1.5px solid var(--line);border-top:4px solid var(--acc);border-radius:var(--r);padding:20px}
-.st::after{content:"→";position:absolute;right:-14px;top:50%;transform:translate(50%,-50%);font-size:20px;color:var(--acc-text)}
-.st:last-child::after{display:none}
-.st b{display:inline-block;font-size:13px;padding:3px 10px;border-radius:99px;margin-bottom:10px;background:var(--acc-soft);color:var(--acc-text)}
-.st p{margin:0;color:var(--mute);font-size:15px}
-@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.st:nth-child(2)::after{display:none}}
-@media(max-width:520px){.flow{grid-template-columns:minmax(0,1fr)}.st::after{display:none}}
-</style>
-<section class="band concrete">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="label">How it works</div><h2>One clear life for every container</h2></div>
-      <p>Each container (called a "load" in the app, and you can rename it) moves through simple steps. Cost, stock and profit update by themselves at every step.</p>
-    </div>
-    <div class="flow">
-      <div class="st"><b>Open</b><h3>Ordered</h3><p>Purchase order or invoice from the supplier, in the supplier's currency.</p></div>
-      <div class="st"><b>Received</b><h3>Costed</h3><p>Freight, duty and clearing added, so every piece carries its true landed cost.</p></div>
-      <div class="st"><b>Ready to sell</b><h3>Priced</h3><p>Sale prices set per item. Nobody can sell below landed cost without the right to.</p></div>
-      <div class="st"><b>Sold out</b><h3>Profit known</h3><p>Every sale and return counted. Final profit of the container is on screen.</p></div>
+<body data-section="product" data-root="" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-head>
+  <div class="head-row">
+    <a class="brand" href="index.html" aria-label="HMD Technologies home"><svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect x="1" y="9" width="32" height="16" rx="2" fill="#0047AB"/><path d="M7 12v10M11 12v10M15 12v10M19 12v10M23 12v10M27 12v10" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="1.6"/><rect x="1" y="5" width="32" height="4" fill="currentColor"/></svg><span class="brand-word"><b>HMD</b> Technologies</span></a>
+    <nav class="nav" aria-label="Main"><ul><li><a href="solutions.html">Solutions</a></li><li><a href="custom-software.html">Custom Software</a></li><li><a href="erp-systems.html">ERP Systems</a></li><li><a href="industries.html">Industries</a></li><li><a href="case-studies.html">Case Studies</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <div class="head-actions">
+      <a class="btn btn-primary btn-sm head-cta" href="contact.html?type=discovery#enquiry" data-magnet><span class="btn-label">Book a Discovery Call</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu"><span class="sr-only">Menu</span><span class="mb-lines" aria-hidden="true"><i></i><i></i></span></button>
     </div>
   </div>
-</section>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Mobile"><ol>
+      <li><a href="solutions.html"><span class="mono">01</span>Solutions</a></li><li><a href="custom-software.html"><span class="mono">02</span>Custom Software</a></li><li><a href="erp-systems.html"><span class="mono">03</span>ERP Systems</a></li><li><a href="industries.html"><span class="mono">04</span>Industries</a></li><li><a href="case-studies.html"><span class="mono">05</span>Case Studies</a></li><li><a href="about.html"><span class="mono">06</span>About</a></li><li><a href="contact.html"><span class="mono">07</span>Contact</a></li>
+    </ol>
+    <a class="btn btn-primary" href="contact.html?type=discovery#enquiry"><span class="btn-label">Book a Discovery Call</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
+    <a class="mm-product mono" href="hmd-container-app.html">Our product: HMD Container App <span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
 
-<style>
-.tour{display:grid;gap:clamp(56px,8vw,104px)}
-.row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,4vw,64px);align-items:center}
-.row:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
-.row:nth-child(even) .row-pic{order:2}
-.row h3{font-size:clamp(24px,2.6vw,32px);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin-bottom:12px}
-.row p{color:var(--mute)}
-.ticks{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
-.ticks li{display:flex;gap:12px;align-items:baseline}
-.ticks li::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.5 2.5L13 6.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat;transform:translateY(3px)}
-.cap{margin-top:10px;font-size:13px;color:var(--mute)}
-@media(max-width:860px){.row,.row:nth-child(even){grid-template-columns:minmax(0,1fr)}.row:nth-child(even) .row-pic{order:0}}
-</style>
-<section class="band" id="tour">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="label">Product tour</div><h2>See it working, screen by screen</h2></div>
-      <p>Every screen below is from the live app. Click any picture to see it full size.</p>
+<section class="page-hero ">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="wrap ph-grid">
+    <div class="ph-copy">
+      <nav class="crumbs mono" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="case-studies.html">Case Studies</a></li><li aria-current="page">HMD Container App</li></ol></nav>
+      <p class="kicker"><span>Our product · Live</span></p>
+      <h1 data-split>HMD Container App</h1>
+      <p class="lede reveal">A cloud ERP for importers and wholesalers. Know what every container cost you, what it earned and what is still left in it, from purchase order to the last sale, across branches and currencies.</p>
+      <div class="btn-row reveal"><a class="btn btn-primary " href="contact.html?type=demo#enquiry" data-magnet><span class="btn-label">Request a demo</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a><a class="btn btn-ghost " href="#tour"><span class="btn-label">Take the tour</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a></div>
     </div>
-    <div class="tour" id="tour-rows"></div>
+    
   </div>
 </section>
-
-<section class="band concrete">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="label">Everything included</div><h2>Built for the whole business, not just the warehouse</h2></div>
-      <p>Modules follow the documents your team already uses, so there is almost nothing new to learn. Switch modules on or off per company.</p>
-    </div>
-    <div class="grid g3" id="feats"></div>
-  </div>
-</section>
-
-<style>
-.reps{display:flex;flex-wrap:wrap;gap:10px}
-.reps span{padding:10px 16px;border:1.5px solid var(--line);border-radius:99px;font-weight:600;background:var(--card);font-size:15px}
-</style>
-<section class="band">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="label">Reports</div><h2>19 reports that answer the real questions</h2></div>
-      <p>Filter by date, load, item, supplier, customer or branch. Totals, charts, and one-click export to Excel or PDF. Cost and margin only for users with the cost right.</p>
-    </div>
-    <div class="reps" id="reports"></div>
-  </div>
-</section>
-
-<section class="band ink">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="label">Under the hood</div><h2>Secure cloud software, built to grow with you</h2></div>
-      <p>A web app that works in any browser, on desktop, tablet and phone. No installation, no server in your office.</p>
-    </div>
-    <div class="grid g4">
-      <div class="tile"><h3>Your own database</h3><p>Every company's data lives in its own separate database, never mixed with anyone else's.</p></div>
-      <div class="tile"><h3>Daily backups</h3><p>Encrypted backups every night, kept off the server, tested by restoring them.</p></div>
-      <div class="tile"><h3>Rights per user</h3><p>Roles, branches and a cost right: staff see exactly what they need, nothing more.</p></div>
-      <div class="tile"><h3>Every change logged</h3><p>Activity log and edit history with reasons, so nothing changes quietly.</p></div>
+<section class="band" style="padding-top:clamp(48px,6vw,72px)"><div class="wrap">
+  <div class="reveal"><figure class="shot">
+  <button class="shot-btn" type="button" data-zoom="assets/screens/dashboard.webp" data-group="tour" data-title="Dashboard" data-caption="Is the month on track, and which loads need someone today?" aria-label="Enlarge screenshot: Dashboard" data-cursor="OPEN">
+    <img src="assets/screens/dashboard-960.webp" srcset="assets/screens/dashboard-960.webp 960w, assets/screens/dashboard.webp 1920w" sizes="(min-width: 1320px) 1320px, 100vw" width="1920" height="1200" alt="HMD Container App dashboard for Demo Traders Ltd showing sales of £19,603.70, stock value of £43,476.44 at landed cost, 10 active loads, team tasks and Head Office London figures in GBP." fetchpriority="high" decoding="async">
+  </button>
+  <figcaption><span class="tag tag-real mono">Real screen · demo data</span> <span>Dashboard. Is the month on track, and which loads need someone today?</span></figcaption>
+</figure></div>
+</div></section>
+<section class="band" style="background:var(--bg-2);border-block:1px solid var(--line)"><div class="wrap split">
+  <div><p class="kicker"><span class="k-n">01</span><span>Landed cost</span></p><h2 data-split>Every piece carries its true cost.</h2><p class="sec-lede reveal">Freight, duty and clearing are shared across the container, so margin is worked out on what the item really cost to land. Moving stock between branches moves its value at cost: a transfer never creates profit.</p></div>
+  <dl class="calc reveal">
+    <div><dt>Unit cost</dt><dd>£200</dd></div>
+    <div><dt>Freight for 10 units</dt><dd>£300</dd></div>
+    <div class="hl"><dt>Landed cost per unit</dt><dd>£230</dd></div>
+    <div><dt>Sale price</dt><dd>£300</dd></div>
+    <div><dt>Profit</dt><dd>£70</dd></div>
+    <div class="hl"><dt>Margin</dt><dd>23.3%</dd></div>
+    <p class="note">Worked example. £300 of freight shared across 10 units adds £30 to each. A transfer to a branch moves the unit at £230, with no profit booked.</p>
+  </dl>
+</div></section>
+<section class="band" id="tour"><div class="wrap">
+  <div class="sec-head"><p class="kicker"><span class="k-n">02</span><span>Product tour</span></p><h2 data-split>The product, screen by screen.</h2><p class="sec-lede reveal">Every screen below is from the live app, shown with demo data. Select a screen to see it full size.</p></div>
+  <div class="tour"><div class="tour-row">
+    <div class="tour-text reveal"><span class="tour-n mono">01 · Loads</span><h3>Loads</h3><p class="q">Which containers are still at sea, which are in the warehouse, and what are they worth?</p><ul class="ticks"><li>One record per shipment, with its documents, cost and stock</li><li>Supplier, origin country and arrival date for every load</li><li>Import loads from Excel and send stock to branches</li></ul></div>
+    <div class="reveal"><figure class="shot">
+  <button class="shot-btn" type="button" data-zoom="assets/screens/loads.webp" data-group="tour" data-title="Loads" data-caption="Which containers are still at sea, which are in the warehouse, and what are they worth?" aria-label="Enlarge screenshot: Loads" data-cursor="OPEN">
+    <img src="assets/screens/loads-960.webp" srcset="assets/screens/loads-960.webp 960w, assets/screens/loads.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1200" alt="Loads list with ten loads: counts for open, received, ready to sell and sold out, and a table of containers with supplier, origin country, arrival date, status and stock value." loading="lazy" decoding="async">
+  </button>
+  
+</figure></div>
+  </div><div class="tour-row">
+    <div class="tour-text reveal"><span class="tour-n mono">02 · Load detail</span><h3>Load detail</h3><p class="q">What did this container actually earn, and what is still sitting in it?</p><ul class="ticks"><li>Load cost is the goods plus freight, duty and clearing</li><li>Profit made so far, and expected profit on the stock left</li><li>Print barcode labels, set sale prices, receive or undo receiving</li></ul></div>
+    <div class="reveal"><figure class="shot">
+  <button class="shot-btn" type="button" data-zoom="assets/screens/load.webp" data-group="tour" data-title="Load detail" data-caption="What did this container actually earn, and what is still sitting in it?" aria-label="Enlarge screenshot: Load detail" data-cursor="OPEN">
+    <img src="assets/screens/load-960.webp" srcset="assets/screens/load-960.webp 960w, assets/screens/load.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1200" alt="Load MSKU4821937 from Shenzhen Brightway Electronics Co: 850 received, 320 sold, 530 on hand, load cost £13,222.60, sold for £11,784.00 and profit made £6,652.68." loading="lazy" decoding="async">
+  </button>
+  
+</figure></div>
+  </div><div class="tour-row">
+    <div class="tour-text reveal"><span class="tour-n mono">03 · Sales invoices</span><h3>Sales invoices</h3><p class="q">Did each invoice sell from the right load, at a price that covers its landed cost?</p><ul class="ticks"><li>Every invoice line takes stock out of the load it came from</li><li>Margin on every invoice, and selling below landed cost is blocked</li><li>Print, PDF or Excel, in English, Arabic or French</li></ul></div>
+    <div class="reveal"><figure class="shot">
+  <button class="shot-btn" type="button" data-zoom="assets/screens/sales.webp" data-group="tour" data-title="Sales invoices" data-caption="Did each invoice sell from the right load, at a price that covers its landed cost?" aria-label="Enlarge screenshot: Sales invoices" data-cursor="OPEN">
+    <img src="assets/screens/sales-960.webp" srcset="assets/screens/sales-960.webp 960w, assets/screens/sales.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1200" alt="Sales invoices list showing each invoice with its customer, the load the stock came from, quantity, net total and margin." loading="lazy" decoding="async">
+  </button>
+  
+</figure></div>
+  </div><div class="tour-row">
+    <div class="tour-text reveal"><span class="tour-n mono">04 · Stock position</span><h3>Stock position</h3><p class="q">How many of this item are left in each load, and what did each one cost us to land?</p><ul class="ticks"><li>Received, sold and on hand for every item in every load</li><li>Valued at landed unit cost, line by line</li><li>Opening quantities and Excel import for go-live</li></ul></div>
+    <div class="reveal"><figure class="shot">
+  <button class="shot-btn" type="button" data-zoom="assets/screens/stock.webp" data-group="tour" data-title="Stock position" data-caption="How many of this item are left in each load, and what did each one cost us to land?" aria-label="Enlarge screenshot: Stock position" data-cursor="OPEN">
+    <img src="assets/screens/stock-960.webp" srcset="assets/screens/stock-960.webp 960w, assets/screens/stock.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1200" alt="Stock position table listing each item by load, with received, sold and on-hand quantities and landed unit cost." loading="lazy" decoding="async">
+  </button>
+  
+</figure></div>
+  </div><div class="tour-row">
+    <div class="tour-text reveal"><span class="tour-n mono">05 · Profitability report</span><h3>Profitability report</h3><p class="q">Which containers made money, and which ones are worth buying again?</p><ul class="ticks"><li>Margin and margin % for each load and for the period</li><li>Includes transfer margin and goods lost in transit</li><li>Export to Excel or PDF in one click</li></ul></div>
+    <div class="reveal"><figure class="shot">
+  <button class="shot-btn" type="button" data-zoom="assets/screens/profit.webp" data-group="tour" data-title="Profitability report" data-caption="Which containers made money, and which ones are worth buying again?" aria-label="Enlarge screenshot: Profitability report" data-cursor="OPEN">
+    <img src="assets/screens/profit-960.webp" srcset="assets/screens/profit-960.webp 960w, assets/screens/profit.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1200" alt="Profitability report by load with landed cost, cost of sales, sales, lost in transit, transfer margin, margin and margin percentage, totalling 47.2%." loading="lazy" decoding="async">
+  </button>
+  
+</figure></div>
+  </div><div class="tour-row">
+    <div class="tour-text reveal"><span class="tour-n mono">06 · Profit & Loss</span><h3>Profit & Loss</h3><p class="q">What did the business make this month, with every cost of goods at its landed value?</p><ul class="ticks"><li>This month, last month or any date range</li><li>Compare with the previous month</li><li>All branches together in your base currency</li></ul></div>
+    <div class="reveal"><figure class="shot">
+  <button class="shot-btn" type="button" data-zoom="assets/screens/pl.webp" data-group="tour" data-title="Profit &amp; Loss" data-caption="What did the business make this month, with every cost of goods at its landed value?" aria-label="Enlarge screenshot: Profit &amp; Loss" data-cursor="OPEN">
+    <img src="assets/screens/pl-960.webp" srcset="assets/screens/pl-960.webp 960w, assets/screens/pl.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1200" alt="Profit and loss report for Demo Traders Ltd Head Office London: sales £19,603.70, cost of goods at landed cost, gross margin £10,594.39 and net profit." loading="lazy" decoding="async">
+  </button>
+  
+</figure></div>
+  </div></div>
+</div></section>
+<section class="band" style="background:var(--bg-2);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="sec-head"><p class="kicker"><span class="k-n">03</span><span>Modules</span></p><h2 data-split>Built for the whole business, not only the warehouse.</h2></div>
+  <div class="cards"><article class="card reveal" style="--i:0"><span class="mono">01</span><h3>Purchases</h3><p>Orders, invoices, returns and supplier payments in the supplier’s currency, with monthly exchange rates.</p></article><article class="card reveal" style="--i:1"><span class="mono">02</span><h3>Landed cost</h3><p>Freight, duty and clearing bills spread across the container, so every piece carries its true cost.</p></article><article class="card reveal" style="--i:2"><span class="mono">03</span><h3>Sales</h3><p>Invoices, quotations, returns, receipts, delivery charges and cash refunds.</p></article><article class="card reveal" style="--i:3"><span class="mono">04</span><h3>Branches & shipments</h3><p>Send stock to a branch, count it on arrival, and settle shorts and extras.</p></article><article class="card reveal" style="--i:0"><span class="mono">05</span><h3>Barcode labels</h3><p>Design and print labels, then scan them to sell and to count stock.</p></article><article class="card reveal" style="--i:1"><span class="mono">06</span><h3>Accounts</h3><p>Expenses, cash and bank, day closing, and customer and supplier balances.</p></article><article class="card reveal" style="--i:2"><span class="mono">07</span><h3>Excel import</h3><p>Bring in items, customers, suppliers, opening stock and invoices from spreadsheets.</p></article><article class="card reveal" style="--i:3"><span class="mono">08</span><h3>Team & tasks</h3><p>User rights, to-do tasks with checks, alerts and a daily email.</p></article></div>
+</div></section>
+<section class="band"><div class="wrap split">
+  <div><p class="kicker"><span class="k-n">04</span><span>Reports</span></p><h2 data-split>19 reports that answer the owner’s questions.</h2><p class="sec-lede reveal">Filter by date, load, item, supplier, customer or branch. One-click export to Excel or PDF. Cost and margin are visible only to users with the cost right.</p></div>
+  <ul class="reports reveal"><li>Loads overview</li><li>Stock</li><li>Purchases</li><li>Sales & margin</li><li>Profitability</li><li>Profit & loss</li><li>Ageing</li><li>Movement</li><li>Customer balances</li><li>Customer receipts</li><li>Customer statements</li><li>Supplier balances</li><li>Supplier payments</li><li>Supplier statements</li><li>Expenses</li><li>Cash & bank</li><li>Shipment differences</li><li>Below-cost sales</li><li>Coded loads</li></ul>
+</div></section>
+<section class="band" style="background:var(--bg-2);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="sec-head"><p class="kicker"><span class="k-n">05</span><span>Safeguards</span></p><h2 data-split>Secure cloud software.</h2><p class="sec-lede reveal">A web app for any browser on desktop, tablet and phone. Nothing to install and no server in your office. Invoices print in English, Arabic or French.</p></div>
+  <div class="cards"><article class="card reveal"><h3>Your own database</h3><p>Each company’s data is kept in its own separate database.</p></article><article class="card reveal"><h3>Nightly backups</h3><p>Encrypted backups every night, stored away from the server and tested by restoring them.</p></article><article class="card reveal"><h3>Rights per user</h3><p>Roles, branches and a separate cost right, so staff see what their job needs.</p></article><article class="card reveal"><h3>Every change logged</h3><p>An activity log and edit history with reasons, so nothing changes quietly.</p></article></div>
+</div></section>
+<section class="final-cta" aria-labelledby="final-title">
+  <canvas class="fc-canvas" data-converge aria-hidden="true"></canvas>
+  <div class="wrap fc-inner">
+    <h2 id="final-title" data-split>Still running your business through spreadsheets, WhatsApp and disconnected systems?</h2>
+    <p class="lede reveal">Let’s design the system your operation actually needs.</p>
+    <div class="btn-row reveal">
+      <a class="btn btn-primary " href="contact.html?type=discovery#enquiry" data-magnet><span class="btn-label">Book a Discovery Call</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
+      <a class="btn btn-ghost " href="contact.html?type=workflow#enquiry"><span class="btn-label">Tell Us About Your Workflow</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
     </div>
   </div>
 </section>
-
 </main>
-
-<style>
-.lb{border:0;padding:0;background:transparent;max-width:min(1400px,96vw);width:96vw}
-.lb::backdrop{background:rgba(6,26,64,.82)}
-.lb img{display:block;width:100%;height:auto;border-radius:10px}
-.lb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#fff;padding:0 0 10px}
-.lb-bar b{font-size:16px}
-.lb-btns{display:flex;gap:8px}
-.lb-btns button{min-width:44px;min-height:44px;border-radius:99px;border:1.5px solid rgba(255,255,255,.6);background:transparent;color:#fff;font:600 15px var(--f);cursor:pointer;padding:0 14px}
-</style>
-<dialog class="lb" id="lb" aria-label="Screenshot">
-  <div class="lb-bar"><b id="lb-t"></b><div class="lb-btns"><button type="button" id="lb-p" aria-label="Previous">←</button><button type="button" id="lb-n" aria-label="Next">→</button><button type="button" id="lb-x">Close</button></div></div>
-  <img id="lb-i" alt="">
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="index.html"><svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect x="1" y="9" width="32" height="16" rx="2" fill="#0047AB"/><path d="M7 12v10M11 12v10M15 12v10M19 12v10M23 12v10M27 12v10" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="1.6"/><rect x="1" y="5" width="32" height="4" fill="currentColor"/></svg><span class="brand-word"><b>HMD</b> Technologies</span></a>
+        <p>Custom ERP platforms, operational software and business systems for UK companies.</p>
+        <p class="mono foot-uk"><span class="dot" aria-hidden="true"></span>UK-based technology team</p>
+      </div>
+      <div class="foot-cols">
+        <div><h2>Solutions</h2><ul><li><a href="erp-systems.html">Custom ERP Systems</a></li><li><a href="custom-software.html">Custom Business Software</a></li><li><a href="solutions.html#automation">Workflow Automation</a></li><li><a href="solutions.html#inventory">Inventory &amp; Warehouse Management</a></li><li><a href="solutions.html#finance">Finance &amp; Reporting</a></li><li><a href="solutions.html#integration">Systems Integration</a></li></ul></div>
+        <div><h2>Industries</h2><ul><li><a href="industries.html#import">Import &amp; Export</a></li><li><a href="industries.html#warehousing">Warehousing &amp; Distribution</a></li><li><a href="industries.html#automotive">Automotive</a></li><li><a href="industries.html#transport">Transport &amp; Logistics</a></li><li><a href="industries.html#wholesale">Wholesale</a></li><li><a href="industries.html#retail">Retail</a></li><li><a href="industries.html#services">Service Businesses</a></li></ul></div>
+        <div><h2>Company</h2><ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="hmd-container-app.html">HMD Container App</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul></div>
+        <div><h2>Case Studies</h2><ul><li><a href="case-studies/hmd-recoveries-exports.html">HMD Recoveries &amp; Exports Ltd</a></li><li><a href="case-studies/sanas-transport.html">Sanas Transport</a></li><li><a href="case-studies/direct-vans-bolton.html">Direct Vans</a></li><li><a href="case-studies.html">All work</a></li></ul></div>
+        <div><h2>Contact</h2><ul><li><a href="contact.html?type=discovery#enquiry">Book a Discovery Call</a></li><li><a href="contact.html?type=workflow#enquiry">Tell us about your workflow</a></li><li><a href="https://hmdtrade.co.uk/">hmdtrade.co.uk</a></li></ul></div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 HMD Technologies</span>
+      <ul class="legal"><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="cookies.html">Cookies</a></li></ul>
+      <a class="to-top mono" href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
+  <div class="lb-bar">
+    <p class="lb-title mono" id="lb-title"></p>
+    <div class="lb-tools">
+      <button type="button" class="lb-btn" data-lb="size" aria-pressed="false">Actual size</button>
+      <button type="button" class="lb-btn" data-lb="prev" aria-label="Previous screenshot">←</button>
+      <button type="button" class="lb-btn" data-lb="next" aria-label="Next screenshot">→</button>
+      <button type="button" class="lb-btn" data-lb="close" aria-label="Close">Close</button>
+    </div>
+  </div>
+  <div class="lb-stage"><img id="lb-img" alt=""></div>
+  <p class="lb-cap" id="lb-cap"></p>
 </dialog>
-
-<footer id="site-foot" class="site-foot" data-title="See the HMD Container App with your own data." data-text="We'll walk you through a live demo and show how it fits your containers, branches and currencies." data-href="contact.html?project=hmd-container-app" data-btn="Book a demo"></footer>
-<script src="js/projects.js?v=4"></script>
-<script src="js/site.js?v=4"></script>
-<script>
-{
-  if (SITE.demoUrl) document.getElementById('cs-btns').insertAdjacentHTML('beforeend', `<a class="btn" href="${esc(SITE.demoUrl)}" rel="noopener">Open live demo</a>`);
-
-  const SHOTS = [
-    { img: 'dashboard', t: 'Dashboard', h: 'The whole business on one screen',
-      p: 'Open the app and see how the month is going before your first cup of tea.',
-      ticks: ['Sales, stock value and money owed, with rings against last period', 'Every branch in its own currency (£, MAD and more)', 'Team tasks, alerts and loads waiting for action'] },
-    { img: 'loads', t: 'Loads', h: 'Every container in one list',
-      p: 'Each shipment is one record. Purchase documents, costs, stock and sales are grouped on it.',
-      ticks: ['Open, received, ready to sell and sold out at a glance', 'Supplier, origin country, arrival and stock value per load', 'Add loads from Excel and send stock to other branches'] },
-    { img: 'load', t: 'Load detail', h: 'True profit per container',
-      p: 'The load page answers the question spreadsheets can\'t: what did this container really make?',
-      ticks: ['Load cost = goods + freight, duty and clearing', 'Sold for, profit made and expected profit on what is left', 'Print barcode labels, set sale prices, receive or undo'] },
-    { img: 'sales', t: 'Sales invoices', h: 'Sell from the right container, at the right price',
-      p: 'Invoices take stock out of the load it came from, so margin is always correct.',
-      ticks: ['Margin on every invoice; selling below landed cost is blocked', 'Scan barcode labels or shop codes to add lines', 'Print, PDF or Excel, in English, Arabic or French'] },
-    { img: 'stock', t: 'Stock position', h: 'Stock by load and item, always up to date',
-      p: 'Received, sold and on hand for every item in every container, valued at landed cost.',
-      ticks: ['Landed unit cost and stock value per line', 'Opening quantities and Excel import for go-live', 'Filter by load status, item or stock level'] },
-    { img: 'profit', t: 'Profitability report', h: 'Know which containers made money',
-      p: 'Landed cost, sales, margin and value left per container, with totals at the bottom.',
-      ticks: ['Margin % per load and for the whole period', 'Includes transfer margin and goods lost in transit', 'Export to Excel or PDF in one click'] },
-    { img: 'pl', t: 'Profit & Loss', h: 'Profit & loss without an accountant',
-      p: 'Sales, cost of goods at landed cost, gross margin and running expenses: the net profit for any period.',
-      ticks: ['This month, last month or any dates', 'Compare with the month before', 'All branches together in your base currency'] },
-  ];
-  document.getElementById('tour-rows').innerHTML = SHOTS.map((s, i) => `
-    <div class="row rv">
-      <div class="row-pic"><button class="shot" type="button" data-zoom="${i}" aria-label="Enlarge: ${esc(s.t)}"><img src="assets/screens/${s.img}.webp" alt="${esc(s.t)} screen of the HMD Container App" loading="lazy" width="1920" height="1200"></button><p class="cap">${esc(s.t)} · demo data</p></div>
-      <div><div class="label">${esc(s.t)}</div><h3>${esc(s.h)}</h3><p>${esc(s.p)}</p><ul class="ticks">${s.ticks.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
-    </div>`).join('');
-
-  const facts = [
-    ['Product type', 'Cloud ERP for importers & wholesalers'],
-    ['Core modules', 'Loads, Sales, Purchase, Stock, Accounts, Reports'],
-    ['Branches', 'Many branches, each in its own currency'],
-    ['Works on', 'Any browser: desktop, tablet and phone'],
-  ];
-  document.getElementById('facts').innerHTML = facts.map(([k, v]) => `<div class="tile"><small>${esc(k)}</small><h3>${esc(v)}</h3></div>`).join('');
-
-  const feats = [
-    ['Purchases', 'Orders, invoices, returns and supplier payments in any currency, with monthly exchange rates.'],
-    ['Sales', 'Invoices, quotations, returns, receipts, delivery charges and cash refunds.'],
-    ['Landed cost', 'Freight, duty and other bills spread over the container automatically.'],
-    ['Branches & shipments', 'Send stock to a branch, count it on arrival, settle shorts and extras.'],
-    ['Barcode labels', 'Design and print labels, scan them to sell and to count stock.'],
-    ['Accounts', 'Expenses, cash & bank, day closing, customer and supplier balances.'],
-    ['Excel import', 'Bring items, customers, suppliers, opening stock and invoices from Excel.'],
-    ['Team & tasks', 'Users with rights, to-do tasks with checks, alerts and a daily email.'],
-    ['Your look', 'Light and dark mode and four designs, including Cobalt.'],
-  ];
-  document.getElementById('feats').innerHTML = feats.map(([h, p]) => `<div class="tile"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
-
-  const reps = ['Loads overview', 'Stock', 'Purchases', 'Sales & Margin', 'Profitability', 'Profit & Loss', 'Ageing', 'Movement', 'Customer balances', 'Customer receipts', 'Customer statements', 'Supplier balances', 'Supplier payments', 'Supplier statements', 'Expenses', 'Cash & Bank', 'Shipment differences', 'Below-cost sales', 'Coded loads'];
-  document.getElementById('reports').innerHTML = reps.map(r => `<span>${esc(r)}</span>`).join('');
-
-  // Lightbox
-  const lb = document.getElementById('lb'), img = document.getElementById('lb-i'), tt = document.getElementById('lb-t');
-  let cur = 0;
-  const show = i => { cur = (i + SHOTS.length) % SHOTS.length; const s = SHOTS[cur]; img.src = `assets/screens/${s.img}.webp`; img.alt = s.t; tt.textContent = s.t; };
-  document.addEventListener('click', e => {
-    const b = e.target.closest('[data-zoom]'); if (!b) return;
-    show(+b.dataset.zoom);
-    if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
-  });
-  document.getElementById('lb-x').addEventListener('click', () => lb.close());
-  document.getElementById('lb-p').addEventListener('click', () => show(cur - 1));
-  document.getElementById('lb-n').addEventListener('click', () => show(cur + 1));
-  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
-  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
-
-  if ('IntersectionObserver' in window) {
-    const io2 = new IntersectionObserver(en => en.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io2.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('#tour-rows .rv').forEach(el => io2.observe(el));
-  } else document.querySelectorAll('#tour-rows .rv').forEach(el => el.classList.add('in'));
-}
-</script>
+<div class="cursor" aria-hidden="true"><span class="cursor-ring"></span><span class="cursor-label"></span></div>
+<script type="module" src="assets/js/site.js"></script>
 </body>
 </html>
