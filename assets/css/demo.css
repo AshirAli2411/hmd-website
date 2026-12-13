@@ -1,0 +1,37 @@
+/* 14-day demo signup + packages (demo.html, demo-verify.html, home packages strip). Uses the site tokens from site.css. */
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.pkg{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+.pkg.is-top{border-color:var(--signal);box-shadow:0 0 0 1px var(--signal),0 18px 40px -24px rgba(0,71,171,.45)}
+.pkg h3{margin:0;font-size:1.35rem;letter-spacing:-.01em}
+.pkg .pkg-for{margin:0;color:var(--text-2);font-size:.95rem;line-height:1.5}
+.pkg .pkg-limits{margin:0;font:500 .76rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--text-3)}
+.pkg .pkg-tag{position:absolute;top:-11px;right:18px;padding:4px 10px;border-radius:999px;background:var(--signal);color:var(--on-ice);font:600 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.pkg ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:.95rem;color:var(--text)}
+.pkg li{position:relative;padding-left:22px;line-height:1.45}
+.pkg li::before{content:"";position:absolute;left:2px;top:.42em;width:10px;height:6px;border-left:2px solid var(--signal);border-bottom:2px solid var(--signal);transform:rotate(-45deg)}
+.pkg li.pkg-plus{color:var(--text-2)}
+.pkg li.pkg-plus::before{border-color:var(--text-3)}
+.pkg .btn{margin-top:auto;align-self:flex-start}
+.demo-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.demo-form .paths{grid-template-columns:repeat(3,1fr)}
+.demo-form .path b{display:block}
+.demo-form .path span{display:block;margin-top:4px;color:var(--text-3);font-size:.82rem}
+.demo-form .path:has(input:checked){border-color:var(--signal);background:var(--signal-a)}
+.demo-form .path:has(input:focus-visible){outline:2px solid var(--signal);outline-offset:2px}
+.demo-form .field .field-error{display:block;min-height:1em;margin-top:6px;color:#B42318;font-size:.84rem}
+.demo-form .field.has-error input{border-color:#B42318}
+.demo-form .terms{display:flex;gap:10px;align-items:flex-start;margin:6px 0 18px;font-size:.92rem;color:var(--text-2)}
+.demo-form .terms input{margin-top:3px;width:18px;height:18px;accent-color:var(--signal)}
+.demo-form .hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.demo-form .ts-box{min-height:66px;margin:4px 0 14px}
+.demo-form button[disabled]{opacity:.6;cursor:progress}
+.demo-done,.verify-box{padding:28px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel-2)}
+.demo-done h2,.verify-box h2{margin:0 0 10px;font-size:1.5rem}
+.demo-done p,.verify-box p{margin:0 0 10px;color:var(--text-2);line-height:1.55}
+.verify-box.is-error{border-color:#F3C0BA;background:#FEF3F2}
+.verify-box.is-ok{border-color:#A6E3C6;background:#ECFDF3}
+.head-login{margin-right:6px;font-size:.92rem;font-weight:500;color:var(--text);text-decoration:none;white-space:nowrap}
+.head-login:hover{color:var(--signal)}
+.mm-login{display:block;margin-top:14px;font-weight:500}
+@media (max-width:1080px){.pkg-grid{grid-template-columns:1fr}.demo-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.demo-form .paths{grid-template-columns:1fr}.head-login{display:none}}

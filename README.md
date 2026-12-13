@@ -12,3 +12,12 @@ Home · Solutions · Custom Software · ERP Systems · Industries · Case Studie
 
 ## Deploy
 Push to `main` → GitHub Pages publishes in 1–2 minutes. Keep the `CNAME` file.
+
+## 14-day demo signup + lighter home (Dec 2026, branch `demo-signup`)
+- `demo.html` (3 packages + signup form), `demo-verify.html` (email confirm), `assets/js/demo.js`, `assets/css/demo.css`.
+  The form posts to the HMD ERP staging API (`data-api`, https://staging-erp.hmdtrade.co.uk); bot check = Cloudflare Turnstile
+  (`data-sitekey` on the form: currently Cloudflare's TEST key, replace with the real site key before going live).
+- Header on every page: Solutions · ERP Systems · Container App · Packages · Case Studies · Contact, "Log in" + "Start free demo".
+- Home: removed the industry strip, positioning, ecosystem, outcomes, industry selector, process, tech and trust bands; added Packages.
+- **Rollback**: branch `rollback/before-declutter` = the site before this change (commit 7f6e937). To go back:
+  reset `main` to that branch and push.
